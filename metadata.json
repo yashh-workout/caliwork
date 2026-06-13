@@ -1,0 +1,6 @@
+{
+  "name": "Solo Leveling RPG Calisthenics",
+  "description": "An adaptive Solo Leveling-themed progressive calisthenics and strength RPG with custom analytics and AI-driven coaching for hybrid athletes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
